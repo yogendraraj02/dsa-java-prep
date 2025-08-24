@@ -20,9 +20,10 @@ public class GraphDFS {
     private static void print(int [][]edges) {
         boolean[] visited = new boolean[edges.length];
         for(int i = 0; i < edges.length; i++){
-
+            if(!visited[i]){
+                printHelper(edges,i, visited);
+            }
         }
-        printHelper(edges,0, visited);
     }
 
     private static void printHelper(int[][] edges, int sv, boolean[] visited) {
